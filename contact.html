@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEVEL 4 // CONTACT ADMIN</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="crt-overlay"></div>
+    <div class="scanline"></div>
+
+    <div class="arcade-container">
+        
+        <header class="game-header">
+            <div class="logo">
+                <h1>SEND_MESSAGE<span class="blink">_</span></h1>
+            </div>
+            <div class="stats-bar">
+                <a href="index.html" class="nav-btn" style="display:inline-block; margin:0;">&lt; RETURN TO BASE</a>
+            </div>
+        </header>
+
+        <main class="content-area">
+            
+            <div class="main-grid">
+                
+                <section class="window" style="flex: 2;">
+                    <div class="window-bar">COMMS_TERMINAL_V1.0</div>
+                    <div class="window-content">
+                        <p style="margin-bottom: 20px; color: #ccc;">> ESTABLISHING CONNECTION...<br>> ENTER CREDENTIALS BELOW:</p>
+                        
+                        <form class="arcade-form" action="#" method="POST">
+                            <div class="form-group">
+                                <label for="name">PLAYER NAME:</label>
+                                <input type="text" id="name" placeholder="INSERT NAME" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">FREQ (EMAIL):</label>
+                                <input type="email" id="email" placeholder="email@example.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">TRANSMISSION:</label>
+                                <textarea id="message" rows="5" placeholder="TYPE YOUR MESSAGE HERE..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="submit-btn">SEND TRANSMISSION [ENTER]</button>
+                        </form>
+                    </div>
+                </section>
+
+                <aside class="sidebar" style="width: 300px;">
+                    <div class="panel">
+                        <h3>DIRECT_LINKS</h3>
+                        <div class="social-grid">
+                            <a href="https://discord.gg/pApxPmrkJG" class="social-link discord">
+                                <span>DISCORD</span>
+                                <small>Server: Online</small>
+                            </a>
+                            <a href="https://github.com/killerZ06" class="social-link github">
+                                <span>GITHUB</span>
+                                <small>Repo: Public</small>
+                            </a>
+                            <a href="https://www.instagram.com/noobies_kz/" class="social-link instagram">
+                                <span>INSTAGRAM&nbsp;</span>
+                                <small>Feed: Active</small>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="panel">
+                        <h3>ADMIN_STATUS</h3>
+                        <p style="color: var(--neon-green); text-align: center; font-size: 1.2rem;">
+                            ● ONLINE
+                        </p>
+                        <p style="text-align: center; font-size: 0.9rem; margin-top:5px;">
+                            Response Time: &lt; 24HRS
+                        </p>
+                    </div>
+                </aside>
+
+            </div>
+
+        </main>
+
+        <footer class="game-footer">
+            <p>WARNING: TROLLS WILL BE BANNED.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

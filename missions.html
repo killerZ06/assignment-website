@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEVEL 3 // ACTIVE MISSIONS</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="crt-overlay"></div>
+    <div class="scanline"></div>
+
+    <div class="arcade-container">
+        
+        <header class="game-header">
+            <div class="logo">
+                <h1>MISSION_LOG<span class="blink">_</span></h1>
+            </div>
+            <div class="stats-bar">
+                <a href="index.html" class="nav-btn" style="display:inline-block; margin:0;">&lt; RETURN TO BASE</a>
+            </div>
+        </header>
+
+        <main class="content-area">
+            
+            <h2 style="text-align:center; color: var(--neon-yellow); margin-bottom: 30px;">// CURRENT OBJECTIVES</h2>
+
+            <div class="mission-card active-mission">
+                <div class="mission-header">
+                    <span class="mission-title">► TARGET: RED DEAD REDEMPTION 2</span>
+                    <span class="badge in-progress">IN PROGRESS</span>
+                </div>
+                <div class="mission-body">
+                    <p><strong>OBJECTIVE:</strong> Survive the decline of the Wild West.</p>
+                    <p><strong>NOTES:</strong> Trying to reach maximum Honor. Still looking for Gavin. Micah is the absolute worst.</p>
+                    
+                    <div class="progress-wrapper">
+                        <span>COMPLETION: 45%</span>
+                        <div class="mission-bar">
+                            <div class="mission-fill" style="width: 45%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mission-card">
+                <div class="mission-header">
+                    <span class="mission-title">► TARGET: WATCH DOGS 2</span>
+                    <span class="badge queued">QUEUED</span>
+                </div>
+                <div class="mission-body">
+                    <p><strong>OBJECTIVE:</strong> Takedown Blume Corp.</p>
+                    <p><strong>NOTES:</strong> Need to brush up on my hacking skills. San Francisco isn't ready for DedSec.</p>
+                    
+                    <div class="progress-wrapper">
+                        <span>COMPLETION: 0%</span>
+                        <div class="mission-bar">
+                            <div class="mission-fill" style="width: 0%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mission-card locked-mission">
+                <div class="mission-header">
+                    <span class="mission-title">► TARGET: GTA VI</span>
+                    <span class="badge locked">LOCKED</span>
+                </div>
+                <div class="mission-body">
+                    <p><strong>OBJECTIVE:</strong> Unknown.</p>
+                    <p><strong>NOTES:</strong> Release date pending. Pre-order status: Negative.</p>
+                    
+                    <div class="progress-wrapper">
+                        <span>UNLOCKING IN: 2026...</span>
+                        <div class="mission-bar striped-bar"></div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <footer class="game-footer">
+            <p>SYNCING MISSION DATA...</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
